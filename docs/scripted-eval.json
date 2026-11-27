@@ -1,0 +1,36 @@
+{
+  "mode": "scripted_fixture",
+  "model": null,
+  "scope": "Three bundled in-distribution synthetic tasks, not a generalization benchmark",
+  "tasks": [
+    {
+      "case": "pagination",
+      "id": "1e87e0d591864fee91dba035277e2be3",
+      "status": "verified",
+      "steps": 6,
+      "seconds": 2.9839999999967404,
+      "tokens": 0,
+      "cost": 0.0
+    },
+    {
+      "case": "discount",
+      "id": "e615a2334b1c4bc98d4e7864feaf5745",
+      "status": "verified",
+      "steps": 6,
+      "seconds": 2.8589999999967404,
+      "tokens": 0,
+      "cost": 0.0
+    },
+    {
+      "case": "slug",
+      "id": "e2e9691ed7d5430e98d29b25e0f45868",
+      "status": "verified",
+      "steps": 6,
+      "seconds": 2.875,
+      "tokens": 0,
+      "cost": 0.0
+    }
+  ],
+  "verified": 3,
+  "total": 3
+}

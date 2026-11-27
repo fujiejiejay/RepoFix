@@ -1,0 +1,5 @@
+{
+  "demo-pagination": {"path":"../examples/demo_shop","snapshot":true,"allowed_paths":["src/"],"target_tests":["tests/test_pagination.py"],"regression_tests":["tests/test_common.py"],"hidden_tests":"../examples/private_checks/pagination","hidden_min_cases":3},
+  "demo-discount": {"path":"../examples/demo_shop","snapshot":true,"allowed_paths":["src/"],"target_tests":["tests/test_discount.py"],"regression_tests":["tests/test_common.py"],"hidden_tests":"../examples/private_checks/discount","hidden_min_cases":3},
+  "demo-slug": {"path":"../examples/demo_shop","snapshot":true,"allowed_paths":["src/"],"target_tests":["tests/test_slug.py"],"regression_tests":["tests/test_common.py"],"hidden_tests":"../examples/private_checks/slug","hidden_min_cases":3}
+}

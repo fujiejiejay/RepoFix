@@ -1,0 +1,272 @@
+{
+  "date": "2026-11-25",
+  "project": "RepoFix single-agent core upgrade",
+  "implemented": [
+    "typed provider errors, bounded protocol corrections, durable Retry-After scheduling, usage ledger",
+    "structured failure diagnosis and stable source collection-error handling",
+    "bounded AST import/reference neighborhood retrieval and complete-message compaction",
+    "versioned cited repair plans required before live model edits",
+    "candidate snapshots, visible-only best selection, rollback, restart and no-progress guard",
+    "target/regression/ruff/mypy/independent validation and visible failure deltas"
+  ],
+  "program_tests": {
+    "passed": 96,
+    "seconds": 55.84,
+    "skipped": 0,
+    "location": "D:/RepoFix",
+    "python": "3.11.16 (existing datapilot environment)",
+    "command": "python -m pytest -q -p no:cacheprovider",
+    "log": "core-tests.txt"
+  },
+  "static_checks": {
+    "ruff": "passed",
+    "frontend_javascript_syntax": "passed"
+  },
+  "docker_engine_acceptance": {
+    "mode": "scripted_fixture",
+    "backend": "docker",
+    "scope": "12 synthetic injected faults in two small fixture repository families; no real-project or model-quality claim in scripted mode",
+    "verified": 12,
+    "total": 12,
+    "tasks": [
+      {
+        "case": "clamp",
+        "family": "numberkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "AssertionError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.422000000020489,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "average",
+        "family": "numberkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "AssertionError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.389999999955762,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "pages",
+        "family": "numberkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "AssertionError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.187000000034459,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "discount",
+        "family": "numberkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "AssertionError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.436999999976251,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "decimal",
+        "family": "numberkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "AssertionError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.842999999993481,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "cross_file",
+        "family": "numberkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "AssertionError",
+        "steps": 6,
+        "attempts": 1,
+        "seconds": 4.422000000020489,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "slug",
+        "family": "textkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "AssertionError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.76600000000326,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "stable_unique",
+        "family": "textkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "AssertionError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.282000000006519,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "prefix",
+        "family": "textkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "AssertionError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.655999999959022,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "tokens",
+        "family": "textkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "AssertionError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.282000000006519,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "import",
+        "family": "textkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "ImportError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.75,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      },
+      {
+        "case": "syntax",
+        "family": "textkit",
+        "status": "verified",
+        "error": null,
+        "error_type": "SyntaxError",
+        "steps": 4,
+        "attempts": 1,
+        "seconds": 4.48399999999674,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "independent_passed": 1
+      }
+    ]
+  },
+  "docker_source_checkers": {
+    "pipeline": {
+      "id": "ed4cb41260eb4ede9cbcd3206a7f4150",
+      "status": "verified",
+      "checks": {
+        "target": {
+          "exit_code": 0,
+          "valid": true
+        },
+        "regression": {
+          "exit_code": 0,
+          "valid": true
+        },
+        "visible": {
+          "exit_code": 0,
+          "valid": true
+        },
+        "check:ruff": {
+          "exit_code": 0,
+          "valid": true
+        },
+        "check:mypy": {
+          "exit_code": 0,
+          "valid": true
+        },
+        "independent": {
+          "exit_code": 0,
+          "valid": true
+        }
+      }
+    },
+    "ruff_good": {
+      "exit_code": 0,
+      "valid": true,
+      "output": "All checks passed!\n"
+    },
+    "mypy_good": {
+      "exit_code": 0,
+      "valid": true,
+      "output": "Success: no issues found in 1 source file\n"
+    },
+    "ruff_bad": {
+      "exit_code": 1,
+      "valid": true,
+      "output": "F401 [*] `sys` imported but unused\n --> src/typed.py:1:8\n  |\n1 | import sys\n  |        ^^^\n2 |\n3 | def value() -> int:\n  |\nhelp: Remove unused import: `sys`\n  |\n  - import sys\r\n1 |\r\n  |\n\nFound 1 error.\n[*] 1 fixable with `--fix`.\n"
+    },
+    "mypy_bad": {
+      "exit_code": 1,
+      "valid": true,
+      "output": "src/typed.py:4: error: Incompatible return value type (got \"str\", expected \"int\")  [return-value]\nFound 1 error in 1 file (checked 1 source file)\n"
+    }
+  },
+  "docker_launch_without_path_override": {
+    "status": "verified",
+    "visible_passed": 4,
+    "independent_passed": 5,
+    "cli_discovery": "Docker Desktop absolute path fallback verified"
+  },
+  "live_model": {
+    "id": "4a53e2cf1f51487eb3cb03fb5da76c5f",
+    "status": "paused_provider",
+    "error": "Model provider returned HTTP 429 (1305): 该模型当前访问量过大，请您稍后再试",
+    "steps": 0,
+    "provider_attempts": 4,
+    "plans": 1,
+    "agent_plans": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "usage_unknown": 4,
+    "checks": {}
+  },
+  "live_limit": "Four HTTP429/1305 responses; three scheduled retries then paused_provider. No live model repair success is claimed for this upgrade; all four responses have unknown billable usage.",
+  "preservation": {
+    "env_not_modified": true,
+    "historical_data_preserved": true,
+    "pre_upgrade_sources_backed_up": true
+  },
+  "limitations": [
+    "12 synthetic injected cases in two small fixture repository families are engine acceptance, not model accuracy or a real-project benchmark",
+    "AST navigation resolves lexical references/static import neighborhoods, not complete dynamic call graphs",
+    "Large benchmark, same-model baselines/ablations, real GitHub publishing and PostgreSQL remain unverified"
+  ]
+}

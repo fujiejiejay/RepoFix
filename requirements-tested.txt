@@ -1,0 +1,12 @@
+# Validated direct dependencies; not a full transitive lock.
+fastapi==0.141.1
+uvicorn==0.52.4
+langgraph==1.2.11
+pydantic==2.14.3
+httpx==0.28.1
+sqlalchemy==2.1.8
+pytest==9.1.1
+build==1.6.1
+ruff==0.17.6
+redis==8.2.0
+fakeredis==2.41.0

@@ -1,0 +1,8 @@
+.env
+.repofix
+.venv
+**/__pycache__
+**/*.egg-info
+.git
+dist
+build

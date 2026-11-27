@@ -1,0 +1,29 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: repofix
+      POSTGRES_PASSWORD: local-development
+      POSTGRES_DB: repofix
+    volumes: ["postgres-data:/var/lib/postgresql/data"]
+    ports: ["127.0.0.1:6544:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U repofix -d repofix"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: ["redis-data:/data"]
+    ports: ["127.0.0.1:6379:6379"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+volumes:
+  postgres-data:
+  redis-data:
+# Run API + worker on the Docker host, so all workspaces use the same host paths.
+# This optional Compose stack provisions PostgreSQL and Redis; SQLite is the default database.

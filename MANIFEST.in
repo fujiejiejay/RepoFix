@@ -1,0 +1,9 @@
+include README.md .env.example Dockerfile compose.yaml
+recursive-include config *.json
+recursive-include docs *.md *.json
+recursive-include docker *.Dockerfile
+recursive-include examples *.py *.json
+recursive-include evals *.py
+recursive-include tests *.py
+recursive-include src/repofix/web *.html *.css *.js
+global-exclude *.pyc

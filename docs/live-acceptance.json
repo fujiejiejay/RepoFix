@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-25",
+  "model": "glm-4.7-flash",
+  "docker_scripted_verified": 3,
+  "docker_scripted_total": 3,
+  "isolation": {
+    "uid": 1000,
+    "model_key_present": false,
+    "github_key_present": false,
+    "source_readonly": true,
+    "network_blocked": true
+  },
+  "live_cases": [
+    {
+      "case": "pagination",
+      "id": "107873d1cbe04baca98b92deda5e714e",
+      "status": "verified",
+      "next_node": "end",
+      "steps": 5,
+      "patch_attempts": 1,
+      "input_tokens": 7140,
+      "output_tokens": 882,
+      "active_seconds": 88.171,
+      "image_id": "sha256:949034cdca8d974c8ba7a0aafb1a8492da7b2b1e78442454043f3f07e48104e6",
+      "error": null,
+      "verification": {
+        "visible": {
+          "exit_code": 0,
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0
+        },
+        "independent": {
+          "exit_code": 0,
+          "passed": 5,
+          "failed": 0,
+          "skipped": 0
+        }
+      }
+    },
+    {
+      "case": "discount",
+      "id": "313192aab1474b7f8a6dbf5a676dfc50",
+      "status": "paused_provider",
+      "next_node": "decide_action",
+      "steps": 4,
+      "patch_attempts": 0,
+      "input_tokens": 4836,
+      "output_tokens": 767,
+      "active_seconds": 36.328,
+      "image_id": "sha256:949034cdca8d974c8ba7a0aafb1a8492da7b2b1e78442454043f3f07e48104e6",
+      "error": "Model provider returned HTTP 429 (1305): 该模型当前访问量过大，请您稍后再试; task paused without fallback",
+      "verification": {}
+    },
+    {
+      "case": "slug",
+      "id": "2fa9592eb93c45d89fed90970e85b88f",
+      "status": "paused_provider",
+      "next_node": "decide_action",
+      "steps": 4,
+      "patch_attempts": 0,
+      "input_tokens": 4849,
+      "output_tokens": 534,
+      "active_seconds": 98.453,
+      "image_id": "sha256:949034cdca8d974c8ba7a0aafb1a8492da7b2b1e78442454043f3f07e48104e6",
+      "error": "Model must return exactly one perform_action tool call",
+      "verification": {}
+    }
+  ],
+  "live_verified": 1,
+  "live_paused": 2,
+  "scope": "Three in-distribution synthetic tasks; availability pauses are not model correctness failures",
+  "recovery": "At most 3 explicit resumes per existing task, 5s cooldown and 5s per request; original budgets retained",
+  "billing": "Token counts from successful responses only; configured zero price is not an actual fee measurement"
+}

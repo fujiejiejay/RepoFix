@@ -1,0 +1,13 @@
+.env
+.repofix/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+eval-results/
+# regenerated delivery bundle; the repository already contains src/
+src.zip
